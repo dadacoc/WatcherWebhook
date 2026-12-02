@@ -12,7 +12,7 @@ A lightweight Python CLI wrapper for monitoring long-running commands and script
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone <https://github.com/dadacoc/WatcherWebhook>
+   git clone https://github.com/dadacoc/WatcherWebhook
    cd WatcherWebhook
    python3 -m venv .venv
    .venv/bin/pip install -r requirements.txt
